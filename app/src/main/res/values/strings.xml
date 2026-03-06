@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">WaterPass</string>
+    <string name="degree_format">Derajat: %.1f°</string>
+</resources>
